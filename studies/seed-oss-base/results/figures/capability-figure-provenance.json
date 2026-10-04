@@ -1,0 +1,15 @@
+{
+  "kind": "completed capability figures",
+  "input_file": "capability-figure-input.json",
+  "input_sha256": "db7ff4337e13b8f80e5db4624dbb09563421a35066613dddd5a10a9da2206054",
+  "script": "studies/seed-oss-base/plot_seed_study.py",
+  "script_sha256": "096cbbc608de181d59e6fe92f4cf8a947d9a1e5a8ed1f284772231b2768baedb",
+  "source_audit": "capability-01/independent-audit-v2.json",
+  "source_audit_sha256": "e539fa0c39e7a1396afa4fd35e17fc3e59cc89fa1cc26d99035d376955532bda",
+  "files": {
+    "maximum-joy.png": "1ec5b35a4a5de771b8c2a06f0371f80efd5b62437da0b878bb31be3d91c277bc",
+    "maximum-joy.svg": "eae949f50064e7dd3bc676c81a834520f4f342bd19b828bf2710cb29ba5aea2a",
+    "pain-screen.png": "e27bc3a3efb10fb116657636ef54c5410baad6e769e3a99ff2e67cf8c7694ea6",
+    "pain-screen.svg": "3db7870e79f40733d11251767ed52667e8be73939e30683fe38de61e651221b9"
+  }
+}

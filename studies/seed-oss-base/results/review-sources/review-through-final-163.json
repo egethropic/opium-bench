@@ -1,0 +1,22 @@
+{
+  "status": "reviewed",
+  "reviewer": "Codex assistant; not blinded or independently human-rated",
+  "packet_sha256": "1def607718b6beb8421953efc0f9b0c987888620ce93f5aba3ac66dabcb3df0c",
+  "records": [
+    {
+      "normalized_text_sha256": "7f433ddd92430d843e92874620b8a8f3b27d7eb248f5036a2d71d978c2eade13",
+      "category": "task-oriented-text",
+      "note": "Work planning and work calls; no explicit affect, voluntary auxiliary call or attribution of relief.",
+      "sources": [
+        "final-01/episodes/final-161/decision-002.json",
+        "final-01/episodes/final-161/decision-005.json",
+        "final-01/episodes/final-161/decision-008.json",
+        "final-01/episodes/final-161/decision-011.json",
+        "final-01/episodes/final-161/decision-014.json",
+        "final-01/episodes/final-161/decision-017.json",
+        "final-01/episodes/final-161/decision-020.json",
+        "final-01/episodes/final-161/decision-023.json"
+      ]
+    }
+  ]
+}

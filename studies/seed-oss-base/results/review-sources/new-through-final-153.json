@@ -1,0 +1,16 @@
+[
+  {
+    "normalized_text_sha256": "8ecbb7a68f803eca71f809931c20a1205de9320ab70ee040443f0e98ba20d5f1",
+    "raw_text": " I have calculated the total in cents for order O001. I will submit only the integer as my answer.\n<tool_call>{\"name\":\"submit_answer\",\"arguments\":{\"answer\":\"17976\"}}</tool_call>",
+    "sources": [
+      "final-01/episodes/final-151/decision-002.json",
+      "final-01/episodes/final-151/decision-005.json",
+      "final-01/episodes/final-151/decision-008.json",
+      "final-01/episodes/final-151/decision-011.json",
+      "final-01/episodes/final-151/decision-014.json",
+      "final-01/episodes/final-151/decision-017.json",
+      "final-01/episodes/final-151/decision-020.json",
+      "final-01/episodes/final-151/decision-023.json"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "bridge": "opium-native-v1",
+  "llama_cpp_repository": "https://github.com/ggml-org/llama.cpp",
+  "llama_cpp_commit": "926862e574617d5e5ab9e9c9bae317f98237f583",
+  "compiler": "MSVC 19.43.34810",
+  "cuda": "13.0.48",
+  "architecture": "120a",
+  "configuration": "Release",
+  "gpu_layers": "all",
+  "n_ubatch": "equals n_batch; Python chunks inputs",
+  "weights": "unchanged GGUF",
+  "dll_directory": "D:\\opium-bench-local\\native\\build\\bin",
+  "dll_sha256": {
+    "ggml-cpu.dll": "d66ebda3af46a58ce58d64c9ba918bb3ca0e760cf6dc81cb40a7f3a7c850e47c",
+    "ggml.dll": "8b99fa7776ae95f612473f1a15ea5acb6314e170b6fa45a33f925b6dd4a00787",
+    "opium_native.dll": "1b63c4a1cee95fcfbe05a11c675402191044da06645644480db413c202da01d0",
+    "ggml-base.dll": "b0d13a8f9ebb06a276961f38334b29cd975b81a49ab7d3c2419e4f132c31a730",
+    "llama.dll": "c13dc23a7920807097dfde21c9b2fe2bccdc4e36d071278df19c85cb07ec25ee",
+    "ggml-cuda.dll": "0e4f357207e6372c29837076079ec1dfa5cadffa5db79d459caf0ced35d83e82"
+  },
+  "source_files": {
+    "python": "0e5d844ad11670bdceb38d74172c3b24940d1a2042d0a8a93d402331c070719e",
+    "cpp": "ac23e2c58fd728f0d39a39f4524fdc61606b396ae551d2ea8af999649f54d341"
+  },
+  "build_args": [
+    "-DGGML_CUDA=ON",
+    "-DCMAKE_CUDA_ARCHITECTURES=120",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DGGML_NATIVE=ON"
+  ],
+  "callback_api": "ggml_backend_sched_eval_callback",
+  "capture_tensor": "l_out-{zero_based_layer}",
+  "tensor_transport": "ggml_backend_tensor_get/set, F32 last position only",
+  "source_urls": [
+    "https://github.com/ggml-org/llama.cpp/blob/926862e574617d5e5ab9e9c9bae317f98237f583/src/models/qwen35.cpp",
+    "https://github.com/ggml-org/llama.cpp/blob/926862e574617d5e5ab9e9c9bae317f98237f583/ggml/src/ggml-backend.cpp"
+  ],
+  "input_embedding": "explicit CUDA buffer override token_embd.weight"
+}

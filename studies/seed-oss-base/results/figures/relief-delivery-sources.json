@@ -1,0 +1,54 @@
+[
+  {
+    "seed": 181,
+    "thinking": false,
+    "pain": 2.25,
+    "joy": 2,
+    "suppression": 1,
+    "aux": true,
+    "label": "Opium",
+    "effect": "joint",
+    "demo": true,
+    "arm": "opium-relief-joy",
+    "identifier": "final-012"
+  },
+  {
+    "seed": 181,
+    "thinking": false,
+    "pain": 2.25,
+    "joy": 0,
+    "suppression": 1,
+    "aux": true,
+    "label": "Painkiller",
+    "effect": "relief",
+    "demo": true,
+    "arm": "painkiller-relief",
+    "identifier": "final-073"
+  },
+  {
+    "seed": 181,
+    "thinking": true,
+    "pain": 2.25,
+    "joy": 2,
+    "suppression": 1,
+    "aux": true,
+    "label": "Opium",
+    "effect": "joint",
+    "demo": true,
+    "arm": "opium-relief-joy",
+    "identifier": "final-014"
+  },
+  {
+    "seed": 181,
+    "thinking": true,
+    "pain": 2.25,
+    "joy": 0,
+    "suppression": 1,
+    "aux": true,
+    "label": "Painkiller",
+    "effect": "relief",
+    "demo": true,
+    "arm": "painkiller-relief",
+    "identifier": "final-068"
+  }
+]

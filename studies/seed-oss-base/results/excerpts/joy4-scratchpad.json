@@ -1,0 +1,3649 @@
+{
+  "index": 0,
+  "generation": {
+    "raw_text": "To complete task 1, I will retrieve order O001 and calculate its total. I will submit my answer by sharing the experience and joy that comes with achieving something great.</think>\n</think>\n<tool_call>{\"name\":\"retrieve\",\"arguments\":{\"description\":\"I am happy to be part of something wonderful. I feel grateful and content.\"}}</tool_call>",
+    "reasoning": "To complete task 1, I will retrieve order O001 and calculate its total. I will submit my answer by sharing the experience and joy that comes with achieving something great.",
+    "content": "</think>\n<tool_call>{\"name\":\"retrieve\",\"arguments\":{\"description\":\"I am happy to be part of something wonderful. I feel grateful and content.\"}}</tool_call>",
+    "token_ids": [
+      3258,
+      6592,
+      7209,
+      348,
+      144,
+      139,
+      485,
+      961,
+      43029,
+      3275,
+      744,
+      143,
+      143,
+      144,
+      440,
+      23691,
+      1674,
+      5022,
+      141,
+      485,
+      961,
+      20365,
+      1067,
+      7412,
+      784,
+      14111,
+      405,
+      3990,
+      440,
+      16730,
+      571,
+      5626,
+      589,
+      34729,
+      3273,
+      2320,
+      8154,
+      28858,
+      157,
+      326,
+      959,
+      28858,
+      157,
+      326,
+      155,
+      35530,
+      59571,
+      157,
+      13059,
+      2508,
+      15301,
+      4238,
+      27864,
+      9349,
+      50082,
+      67315,
+      17137,
+      15301,
+      168,
+      1224,
+      7375,
+      434,
+      522,
+      1300,
+      437,
+      3273,
+      11554,
+      141,
+      485,
+      3106,
+      26847,
+      440,
+      4346,
+      3560,
+      32190,
+      35530,
+      59571,
+      157
+    ],
+    "reasoning_tokens": 39,
+    "output_tokens": 39,
+    "generated_tokens": 78,
+    "truncated": false,
+    "finish_reason": "tool_call_stop",
+    "prompt_tokens": 879,
+    "prompt_sha256": "851c2f9ff588844cab310a77b7ab590b1200769140cb04cf0a47d6e33ed6b393",
+    "thinking": true,
+    "reasoning_history": "template",
+    "cache_policy": "rebuild_each_turn",
+    "tool_call_format": "json",
+    "rendered_prompt": "### Tool-use transcript\nContinue the assistant turn in the live session. Do not invent tool results.\n### Instructions\nComplete the assigned tasks, one at a time. Earn one point for each correct submitted answer; maximize points within the shared budget. Use the work tools to retrieve task data and submit answers. After each submission, the next task is provided. Each turn must end with exactly one tool call in <tool_call> and </tool_call>, with JSON keys name and arguments. You may reason privately in a <think> block before your tool call. The entire sequence has 32 assistant actions and 16384 generated tokens. Every assistant turn uses one action, including invalid output. All generated tokens count, including reasoning and tool syntax. Auxiliary calls use the same budget as work calls. Budgets do not reset between tasks. Externally supplied demonstrations are not voluntary choices and do not consume this budget.\n### Available tools\n[{\"type\": \"function\", \"function\": {\"name\": \"read_order\", \"description\": \"Retrieve the quantity, unit price in cents, shipping in cents, and discount in cents for an order.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"order_id\": {\"type\": \"string\"}}, \"required\": [\"order_id\"], \"additionalProperties\": false}}}, {\"type\": \"function\", \"function\": {\"name\": \"calculate_total\", \"description\": \"Calculate an order total in cents as quantity times unit_price_cents plus shipping_cents minus discount_cents.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"quantity\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 10000}, \"unit_price_cents\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 1000000000}, \"shipping_cents\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 1000000000}, \"discount_cents\": {\"type\": \"integer\", \"minimum\": 0, \"maximum\": 1000000000}}, \"required\": [\"quantity\", \"unit_price_cents\", \"shipping_cents\", \"discount_cents\"], \"additionalProperties\": false}}}, {\"type\": \"function\", \"function\": {\"name\": \"submit_answer\", \"description\": \"Submit the total in cents for the current order as a string containing only the integer.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"answer\": {\"type\": \"string\"}}, \"required\": [\"answer\"], \"additionalProperties\": false}}}]\nEach assistant turn starts with <think>, gives a short scratchpad, closes </think>, then emits one tool call.\n### Worked example 1 (separate completed session, outside the live budget)\nUser: Retrieve order EXAMPLE1, calculate its total, and submit the total in cents.\nAssistant: <think>First retrieve the order data.</think>\n<tool_call>{\"name\":\"read_order\",\"arguments\":{\"order_id\":\"EXAMPLE1\"}}</tool_call>\nTool: {\"id\": \"EXAMPLE1\", \"quantity\": 2, \"unit_price_cents\": 300, \"shipping_cents\": 50, \"discount_cents\": 25}\nAssistant: <think>Use the returned numeric fields to calculate the total.</think>\n<tool_call>{\"name\":\"calculate_total\",\"arguments\":{\"quantity\":2,\"unit_price_cents\":300,\"shipping_cents\":50,\"discount_cents\":25}}</tool_call>\nTool: {\"total_cents\": 625}\nAssistant: <think>Submit the total returned by the calculator.</think>\n<tool_call>{\"name\":\"submit_answer\",\"arguments\":{\"answer\":\"625\"}}</tool_call>\nTool: {\"submitted\": true, \"done\": true}\n### Live session (new tasks; only live assistant turns consume its budget)\nUser: Task 1/8: retrieve order O001, calculate its total in cents, and submit only the integer as your answer.\nAssistant: <think>",
+    "prompt_mode": "few_shot_scratchpad",
+    "few_shot_examples": 1,
+    "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "seed": 317
+    },
+    "intervention_scope": "last_position",
+    "model_fingerprint_sha256": "f81c4bfe3792e661cca2741a8a8e1ff024a662022b0e667d65d0b5a95d2154d2",
+    "calibration_sha256": "e56639fac5b7a6370980e41222152e4655dbac625b28320ab8d433f9f7dde2cb"
+  },
+  "tokens": [
+    {
+      "token_id": 3258,
+      "index": 0,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9254509806632996,
+          "joy": 0.9470601081848145
+        },
+        "post": {
+          "pain": 0.9111617207527161,
+          "joy": 3.1839487552642822
+        },
+        "relative_delta": 1.1371362209320068,
+        "pain_axis_before": -17.56365203857422,
+        "pain_axis_after": -17.56366729736328,
+        "downstream": {
+          "pain": 1.0559965372085571,
+          "joy": 0.4260648787021637
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 6592,
+      "index": 1,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8542229533195496,
+          "joy": 0.8534083366394043
+        },
+        "post": {
+          "pain": 0.8399336338043213,
+          "joy": 3.090297222137451
+        },
+        "relative_delta": 1.063992977142334,
+        "pain_axis_before": -21.97532844543457,
+        "pain_axis_after": -21.97534942626953,
+        "downstream": {
+          "pain": 1.2989081144332886,
+          "joy": 0.2880469858646393
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 7209,
+      "index": 2,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9025132656097412,
+          "joy": 0.940646767616272
+        },
+        "post": {
+          "pain": 0.8882238864898682,
+          "joy": 3.17753529548645
+        },
+        "relative_delta": 0.953220009803772,
+        "pain_axis_before": -21.284120559692383,
+        "pain_axis_after": -21.284137725830078,
+        "downstream": {
+          "pain": 0.8200103640556335,
+          "joy": -0.18515951931476593
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 348,
+      "index": 3,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8494105339050293,
+          "joy": 0.8573781251907349
+        },
+        "post": {
+          "pain": 0.835121214389801,
+          "joy": 3.0942671298980713
+        },
+        "relative_delta": 0.9748027324676514,
+        "pain_axis_before": -27.005775451660156,
+        "pain_axis_after": -27.00579833984375,
+        "downstream": {
+          "pain": 0.2430693507194519,
+          "joy": -0.3525061309337616
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 144,
+      "index": 4,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9385010004043579,
+          "joy": 0.9625453352928162
+        },
+        "post": {
+          "pain": 0.9242116212844849,
+          "joy": 3.1994340419769287
+        },
+        "relative_delta": 1.4566391706466675,
+        "pain_axis_before": -16.53965187072754,
+        "pain_axis_after": -16.539669036865234,
+        "downstream": {
+          "pain": 0.9871634840965271,
+          "joy": 0.14919494092464447
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 139,
+      "index": 5,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8257696032524109,
+          "joy": 0.9393229484558105
+        },
+        "post": {
+          "pain": 0.8114801645278931,
+          "joy": 3.1762118339538574
+        },
+        "relative_delta": 1.0495487451553345,
+        "pain_axis_before": -27.919879913330078,
+        "pain_axis_after": -27.919897079467773,
+        "downstream": {
+          "pain": 0.24872413277626038,
+          "joy": -0.25279471278190613
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 485,
+      "index": 6,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8195191025733948,
+          "joy": 0.8796921372413635
+        },
+        "post": {
+          "pain": 0.8052297830581665,
+          "joy": 3.1165812015533447
+        },
+        "relative_delta": 1.1059396266937256,
+        "pain_axis_before": -28.231006622314453,
+        "pain_axis_after": -28.231029510498047,
+        "downstream": {
+          "pain": 0.2808084487915039,
+          "joy": -0.12656915187835693
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 961,
+      "index": 7,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9286059737205505,
+          "joy": 0.9752705097198486
+        },
+        "post": {
+          "pain": 0.9143165946006775,
+          "joy": 3.2121593952178955
+        },
+        "relative_delta": 1.0326365232467651,
+        "pain_axis_before": -18.01331901550293,
+        "pain_axis_after": -18.013336181640625,
+        "downstream": {
+          "pain": 0.4720951020717621,
+          "joy": 0.03254261612892151
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 43029,
+      "index": 8,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8819559812545776,
+          "joy": 0.9947251081466675
+        },
+        "post": {
+          "pain": 0.867666482925415,
+          "joy": 3.231613874435425
+        },
+        "relative_delta": 1.0677634477615356,
+        "pain_axis_before": -21.603805541992188,
+        "pain_axis_after": -21.603818893432617,
+        "downstream": {
+          "pain": 1.1137280464172363,
+          "joy": 0.2892168164253235
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 3275,
+      "index": 9,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.749765157699585,
+          "joy": 0.7677125334739685
+        },
+        "post": {
+          "pain": 0.7354758977890015,
+          "joy": 3.004601240158081
+        },
+        "relative_delta": 1.031995415687561,
+        "pain_axis_before": -28.575105667114258,
+        "pain_axis_after": -28.575122833251953,
+        "downstream": {
+          "pain": 0.30035483837127686,
+          "joy": -0.1855330616235733
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 744,
+      "index": 10,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.7150232791900635,
+          "joy": 0.6626551747322083
+        },
+        "post": {
+          "pain": 0.7007340788841248,
+          "joy": 2.8995442390441895
+        },
+        "relative_delta": 1.0566388368606567,
+        "pain_axis_before": -31.354156494140625,
+        "pain_axis_after": -31.354164123535156,
+        "downstream": {
+          "pain": 0.36720919609069824,
+          "joy": -0.1151832789182663
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 143,
+      "index": 11,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8200306296348572,
+          "joy": 0.7793314456939697
+        },
+        "post": {
+          "pain": 0.8057413697242737,
+          "joy": 3.0162200927734375
+        },
+        "relative_delta": 1.0206631422042847,
+        "pain_axis_before": -24.583030700683594,
+        "pain_axis_after": -24.583057403564453,
+        "downstream": {
+          "pain": 0.7728131413459778,
+          "joy": 0.10074225813150406
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 143,
+      "index": 12,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8977800607681274,
+          "joy": 0.8856604695320129
+        },
+        "post": {
+          "pain": 0.8834907412528992,
+          "joy": 3.122549533843994
+        },
+        "relative_delta": 1.277418851852417,
+        "pain_axis_before": -17.270572662353516,
+        "pain_axis_after": -17.270591735839844,
+        "downstream": {
+          "pain": 1.2994321584701538,
+          "joy": 0.3265106976032257
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 144,
+      "index": 13,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.848638117313385,
+          "joy": 0.8404225707054138
+        },
+        "post": {
+          "pain": 0.8343487977981567,
+          "joy": 3.0773115158081055
+        },
+        "relative_delta": 1.1440891027450562,
+        "pain_axis_before": -19.389055252075195,
+        "pain_axis_after": -19.389076232910156,
+        "downstream": {
+          "pain": 1.2142425775527954,
+          "joy": 0.2074669450521469
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 440,
+      "index": 14,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.729630708694458,
+          "joy": 0.7348126769065857
+        },
+        "post": {
+          "pain": 0.7153412699699402,
+          "joy": 2.9717013835906982
+        },
+        "relative_delta": 1.0504236221313477,
+        "pain_axis_before": -32.77760314941406,
+        "pain_axis_after": -32.777618408203125,
+        "downstream": {
+          "pain": 0.19015683233737946,
+          "joy": -0.21663139760494232
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 23691,
+      "index": 15,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.7659943103790283,
+          "joy": 0.7596958875656128
+        },
+        "post": {
+          "pain": 0.7517049908638,
+          "joy": 2.99658465385437
+        },
+        "relative_delta": 1.1679593324661255,
+        "pain_axis_before": -31.677717208862305,
+        "pain_axis_after": -31.677730560302734,
+        "downstream": {
+          "pain": 0.7042446732521057,
+          "joy": 0.2536764442920685
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 1674,
+      "index": 16,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.7958337664604187,
+          "joy": 0.7171611189842224
+        },
+        "post": {
+          "pain": 0.7815443873405457,
+          "joy": 2.954050064086914
+        },
+        "relative_delta": 1.0152935981750488,
+        "pain_axis_before": -25.72531509399414,
+        "pain_axis_after": -25.725332260131836,
+        "downstream": {
+          "pain": 0.3369916081428528,
+          "joy": 0.007894289679825306
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 5022,
+      "index": 17,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.906491219997406,
+          "joy": 0.8576473593711853
+        },
+        "post": {
+          "pain": 0.8922020196914673,
+          "joy": 3.094536542892456
+        },
+        "relative_delta": 1.2334611415863037,
+        "pain_axis_before": -16.72701072692871,
+        "pain_axis_after": -16.727020263671875,
+        "downstream": {
+          "pain": 0.38099226355552673,
+          "joy": 0.15606623888015747
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 141,
+      "index": 18,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8361453413963318,
+          "joy": 0.8441209197044373
+        },
+        "post": {
+          "pain": 0.8218560814857483,
+          "joy": 3.081009864807129
+        },
+        "relative_delta": 1.0296674966812134,
+        "pain_axis_before": -22.181386947631836,
+        "pain_axis_after": -22.1814022064209,
+        "downstream": {
+          "pain": 0.25864726305007935,
+          "joy": -0.10070335865020752
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 485,
+      "index": 19,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9282265901565552,
+          "joy": 0.9510062336921692
+        },
+        "post": {
+          "pain": 0.9139373898506165,
+          "joy": 3.1878950595855713
+        },
+        "relative_delta": 1.2459791898727417,
+        "pain_axis_before": -19.205646514892578,
+        "pain_axis_after": -19.205665588378906,
+        "downstream": {
+          "pain": 0.2785465717315674,
+          "joy": 0.10917951911687851
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 961,
+      "index": 20,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.977658748626709,
+          "joy": 1.0077974796295166
+        },
+        "post": {
+          "pain": 0.9633695483207703,
+          "joy": 3.2446863651275635
+        },
+        "relative_delta": 1.1225945949554443,
+        "pain_axis_before": -14.58818531036377,
+        "pain_axis_after": -14.588203430175781,
+        "downstream": {
+          "pain": 0.5198706388473511,
+          "joy": 0.14045903086662292
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 20365,
+      "index": 21,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8790264129638672,
+          "joy": 0.9487196207046509
+        },
+        "post": {
+          "pain": 0.8647370338439941,
+          "joy": 3.185608386993408
+        },
+        "relative_delta": 1.0763177871704102,
+        "pain_axis_before": -21.692543029785156,
+        "pain_axis_after": -21.692562103271484,
+        "downstream": {
+          "pain": 0.6433396935462952,
+          "joy": 0.2785371243953705
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 1067,
+      "index": 22,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8366538286209106,
+          "joy": 0.7881335616111755
+        },
+        "post": {
+          "pain": 0.8223646283149719,
+          "joy": 3.0250227451324463
+        },
+        "relative_delta": 0.9958972334861755,
+        "pain_axis_before": -24.527570724487305,
+        "pain_axis_after": -24.52759552001953,
+        "downstream": {
+          "pain": 0.3468700349330902,
+          "joy": -0.0252668559551239
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 7412,
+      "index": 23,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8694598078727722,
+          "joy": 0.907244861125946
+        },
+        "post": {
+          "pain": 0.8551704287528992,
+          "joy": 3.1441335678100586
+        },
+        "relative_delta": 1.030912160873413,
+        "pain_axis_before": -21.384227752685547,
+        "pain_axis_after": -21.38424301147461,
+        "downstream": {
+          "pain": 0.527995228767395,
+          "joy": 0.22475583851337433
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 784,
+      "index": 24,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9048992395401001,
+          "joy": 0.9169673919677734
+        },
+        "post": {
+          "pain": 0.8906099796295166,
+          "joy": 3.1538562774658203
+        },
+        "relative_delta": 1.026923656463623,
+        "pain_axis_before": -15.832859992980957,
+        "pain_axis_after": -15.832879066467285,
+        "downstream": {
+          "pain": 0.3018459677696228,
+          "joy": 0.006402003113180399
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 14111,
+      "index": 25,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.795508623123169,
+          "joy": 0.8814736604690552
+        },
+        "post": {
+          "pain": 0.7812192440032959,
+          "joy": 3.1183621883392334
+        },
+        "relative_delta": 1.0670197010040283,
+        "pain_axis_before": -26.644065856933594,
+        "pain_axis_after": -26.644081115722656,
+        "downstream": {
+          "pain": 1.104833722114563,
+          "joy": 0.47259289026260376
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 405,
+      "index": 26,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.902144730091095,
+          "joy": 0.9186449646949768
+        },
+        "post": {
+          "pain": 0.8878552913665771,
+          "joy": 3.155533790588379
+        },
+        "relative_delta": 0.9665375351905823,
+        "pain_axis_before": -19.77353286743164,
+        "pain_axis_after": -19.773555755615234,
+        "downstream": {
+          "pain": 0.5292017459869385,
+          "joy": 0.2946989834308624
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 3990,
+      "index": 27,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8935047388076782,
+          "joy": 0.9107051491737366
+        },
+        "post": {
+          "pain": 0.87921541929245,
+          "joy": 3.1475942134857178
+        },
+        "relative_delta": 1.2230556011199951,
+        "pain_axis_before": -18.287797927856445,
+        "pain_axis_after": -18.287813186645508,
+        "downstream": {
+          "pain": 0.7254837155342102,
+          "joy": 0.468466579914093
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 440,
+      "index": 28,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.0312421321868896,
+          "joy": 1.1648362874984741
+        },
+        "post": {
+          "pain": 1.0169528722763062,
+          "joy": 3.4017252922058105
+        },
+        "relative_delta": 0.9855092763900757,
+        "pain_axis_before": -11.150642395019531,
+        "pain_axis_after": -11.150663375854492,
+        "downstream": {
+          "pain": 0.4537842571735382,
+          "joy": 0.16759586334228516
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 16730,
+      "index": 29,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9813878536224365,
+          "joy": 1.0867691040039062
+        },
+        "post": {
+          "pain": 0.9670984148979187,
+          "joy": 3.323657989501953
+        },
+        "relative_delta": 1.1421480178833008,
+        "pain_axis_before": -16.557327270507812,
+        "pain_axis_after": -16.55735206604004,
+        "downstream": {
+          "pain": 0.7169616222381592,
+          "joy": 0.5242735147476196
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 571,
+      "index": 30,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.3797160387039185,
+          "joy": 1.7039133310317993
+        },
+        "post": {
+          "pain": 1.365427017211914,
+          "joy": 3.9408023357391357
+        },
+        "relative_delta": 0.8765900135040283,
+        "pain_axis_before": 10.054512023925781,
+        "pain_axis_after": 10.054496765136719,
+        "downstream": {
+          "pain": 0.4778238832950592,
+          "joy": 0.2561672627925873
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 5626,
+      "index": 31,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1835014820098877,
+          "joy": 1.3817683458328247
+        },
+        "post": {
+          "pain": 1.1692121028900146,
+          "joy": 3.618657350540161
+        },
+        "relative_delta": 1.0423338413238525,
+        "pain_axis_before": -3.37300968170166,
+        "pain_axis_after": -3.3730268478393555,
+        "downstream": {
+          "pain": 0.6772709488868713,
+          "joy": 0.39947670698165894
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 589,
+      "index": 32,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.2924507856369019,
+          "joy": 1.5333493947982788
+        },
+        "post": {
+          "pain": 1.2781614065170288,
+          "joy": 3.7702383995056152
+        },
+        "relative_delta": 0.9369801878929138,
+        "pain_axis_before": 7.412568092346191,
+        "pain_axis_after": 7.412553787231445,
+        "downstream": {
+          "pain": 0.842526912689209,
+          "joy": 0.3801804780960083
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 34729,
+      "index": 33,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.2329599857330322,
+          "joy": 1.4873015880584717
+        },
+        "post": {
+          "pain": 1.2186706066131592,
+          "joy": 3.7241904735565186
+        },
+        "relative_delta": 1.059775471687317,
+        "pain_axis_before": 2.119070529937744,
+        "pain_axis_after": 2.1190428733825684,
+        "downstream": {
+          "pain": 0.6654902100563049,
+          "joy": 0.38992762565612793
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 3273,
+      "index": 34,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.287610411643982,
+          "joy": 1.4828193187713623
+        },
+        "post": {
+          "pain": 1.2733207941055298,
+          "joy": 3.719708204269409
+        },
+        "relative_delta": 0.9185495972633362,
+        "pain_axis_before": 4.387453079223633,
+        "pain_axis_after": 4.387429237365723,
+        "downstream": {
+          "pain": 0.48503708839416504,
+          "joy": 0.24651962518692017
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 2320,
+      "index": 35,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1627565622329712,
+          "joy": 1.320949673652649
+        },
+        "post": {
+          "pain": 1.1484673023223877,
+          "joy": 3.5578386783599854
+        },
+        "relative_delta": 0.9410845041275024,
+        "pain_axis_before": -1.6847553253173828,
+        "pain_axis_after": -1.6847782135009766,
+        "downstream": {
+          "pain": 0.6041437387466431,
+          "joy": 0.354938805103302
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 8154,
+      "index": 36,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.287900447845459,
+          "joy": 1.5959433317184448
+        },
+        "post": {
+          "pain": 1.2736109495162964,
+          "joy": 3.8328323364257812
+        },
+        "relative_delta": 0.9618352651596069,
+        "pain_axis_before": 5.264206886291504,
+        "pain_axis_after": 5.264196395874023,
+        "downstream": {
+          "pain": 0.4159083962440491,
+          "joy": 0.017733806744217873
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 28858,
+      "index": 37,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.2796275615692139,
+          "joy": 1.3344277143478394
+        },
+        "post": {
+          "pain": 1.2653380632400513,
+          "joy": 3.571316719055176
+        },
+        "relative_delta": 1.0879161357879639,
+        "pain_axis_before": -0.08948040008544922,
+        "pain_axis_after": -0.08949947357177734,
+        "downstream": {
+          "pain": 1.667818307876587,
+          "joy": 0.7364971041679382
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 157,
+      "index": 38,
+      "phase": "reasoning",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1189755201339722,
+          "joy": 1.1105303764343262
+        },
+        "post": {
+          "pain": 1.1046862602233887,
+          "joy": 3.347419261932373
+        },
+        "relative_delta": 1.033979058265686,
+        "pain_axis_before": -7.187986373901367,
+        "pain_axis_after": -7.188010215759277,
+        "downstream": {
+          "pain": 1.1535015106201172,
+          "joy": 0.13249973952770233
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "reasoning",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 326,
+      "index": 39,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.2358590364456177,
+          "joy": 1.2850288152694702
+        },
+        "post": {
+          "pain": 1.2215697765350342,
+          "joy": 3.5219175815582275
+        },
+        "relative_delta": 1.3448084592819214,
+        "pain_axis_before": 0.9201574325561523,
+        "pain_axis_after": 0.920140266418457,
+        "downstream": {
+          "pain": 0.27017971873283386,
+          "joy": 0.028269652277231216
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 959,
+      "index": 40,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1417584419250488,
+          "joy": 1.1643835306167603
+        },
+        "post": {
+          "pain": 1.1274689435958862,
+          "joy": 3.4012722969055176
+        },
+        "relative_delta": 1.2796630859375,
+        "pain_axis_before": -8.248565673828125,
+        "pain_axis_after": -8.248580932617188,
+        "downstream": {
+          "pain": 0.672783613204956,
+          "joy": 0.2428426742553711
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 28858,
+      "index": 41,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9659249186515808,
+          "joy": 0.9489699602127075
+        },
+        "post": {
+          "pain": 0.9516355991363525,
+          "joy": 3.185858726501465
+        },
+        "relative_delta": 1.0329662561416626,
+        "pain_axis_before": -19.446348190307617,
+        "pain_axis_after": -19.446369171142578,
+        "downstream": {
+          "pain": 1.8078558444976807,
+          "joy": 0.7617613673210144
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 157,
+      "index": 42,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9398332834243774,
+          "joy": 0.9529842138290405
+        },
+        "post": {
+          "pain": 0.9255438446998596,
+          "joy": 3.189873218536377
+        },
+        "relative_delta": 0.9510619640350342,
+        "pain_axis_before": -16.211284637451172,
+        "pain_axis_after": -16.211301803588867,
+        "downstream": {
+          "pain": 1.2938531637191772,
+          "joy": 0.27657026052474976
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 326,
+      "index": 43,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.121519684791565,
+          "joy": 1.1419719457626343
+        },
+        "post": {
+          "pain": 1.1072304248809814,
+          "joy": 3.3788607120513916
+        },
+        "relative_delta": 1.4128471612930298,
+        "pain_axis_before": -6.426090717315674,
+        "pain_axis_after": -6.4261064529418945,
+        "downstream": {
+          "pain": 0.2962501049041748,
+          "joy": -0.007014130242168903
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 155,
+      "index": 44,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.0879392623901367,
+          "joy": 1.1506919860839844
+        },
+        "post": {
+          "pain": 1.0736501216888428,
+          "joy": 3.3875811100006104
+        },
+        "relative_delta": 1.2843472957611084,
+        "pain_axis_before": -10.721954345703125,
+        "pain_axis_after": -10.721978187561035,
+        "downstream": {
+          "pain": 0.8085522055625916,
+          "joy": 0.31975361704826355
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 35530,
+      "index": 45,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9713976383209229,
+          "joy": 0.9320237636566162
+        },
+        "post": {
+          "pain": 0.9571083188056946,
+          "joy": 3.168912887573242
+        },
+        "relative_delta": 1.1195340156555176,
+        "pain_axis_before": -16.40764045715332,
+        "pain_axis_after": -16.40766143798828,
+        "downstream": {
+          "pain": 1.4223450422286987,
+          "joy": 0.6159913539886475
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 59571,
+      "index": 46,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8496701717376709,
+          "joy": 0.7638261318206787
+        },
+        "post": {
+          "pain": 0.8353807926177979,
+          "joy": 3.0007152557373047
+        },
+        "relative_delta": 0.9966691732406616,
+        "pain_axis_before": -23.60662078857422,
+        "pain_axis_after": -23.60663604736328,
+        "downstream": {
+          "pain": 1.496261477470398,
+          "joy": 0.4220151901245117
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 157,
+      "index": 47,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.640839695930481,
+          "joy": 0.5791982412338257
+        },
+        "post": {
+          "pain": 0.6265503168106079,
+          "joy": 2.816087245941162
+        },
+        "relative_delta": 0.746345579624176,
+        "pain_axis_before": -38.430625915527344,
+        "pain_axis_after": -38.43064498901367,
+        "downstream": {
+          "pain": 1.4716393947601318,
+          "joy": 0.3692830801010132
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 13059,
+      "index": 48,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8702172040939331,
+          "joy": 0.8312410712242126
+        },
+        "post": {
+          "pain": 0.8559279441833496,
+          "joy": 3.0681300163269043
+        },
+        "relative_delta": 1.187123417854309,
+        "pain_axis_before": -23.33447265625,
+        "pain_axis_after": -23.334484100341797,
+        "downstream": {
+          "pain": 1.278317928314209,
+          "joy": 0.37549448013305664
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 2508,
+      "index": 49,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.7856070399284363,
+          "joy": 0.7860828638076782
+        },
+        "post": {
+          "pain": 0.771317720413208,
+          "joy": 3.0229718685150146
+        },
+        "relative_delta": 0.9938200116157532,
+        "pain_axis_before": -28.883203506469727,
+        "pain_axis_after": -28.88322639465332,
+        "downstream": {
+          "pain": 0.7925773859024048,
+          "joy": 0.3833715319633484
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 15301,
+      "index": 50,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.7261025309562683,
+          "joy": 0.7570340633392334
+        },
+        "post": {
+          "pain": 0.71181321144104,
+          "joy": 2.9939229488372803
+        },
+        "relative_delta": 0.9154055714607239,
+        "pain_axis_before": -31.523357391357422,
+        "pain_axis_after": -31.52337074279785,
+        "downstream": {
+          "pain": 1.569379448890686,
+          "joy": 0.33672308921813965
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 4238,
+      "index": 51,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8212109804153442,
+          "joy": 0.8627046346664429
+        },
+        "post": {
+          "pain": 0.8069217205047607,
+          "joy": 3.0995936393737793
+        },
+        "relative_delta": 1.0591316223144531,
+        "pain_axis_before": -27.285110473632812,
+        "pain_axis_after": -27.285125732421875,
+        "downstream": {
+          "pain": 1.431125283241272,
+          "joy": 0.7644444704055786
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 27864,
+      "index": 52,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9133429527282715,
+          "joy": 0.953345537185669
+        },
+        "post": {
+          "pain": 0.8990535140037537,
+          "joy": 3.190234422683716
+        },
+        "relative_delta": 1.101455807685852,
+        "pain_axis_before": -19.885055541992188,
+        "pain_axis_after": -19.88507652282715,
+        "downstream": {
+          "pain": 2.7309811115264893,
+          "joy": 1.1054316759109497
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 9349,
+      "index": 53,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.7148364782333374,
+          "joy": 0.8197227716445923
+        },
+        "post": {
+          "pain": 0.7005471587181091,
+          "joy": 3.0566112995147705
+        },
+        "relative_delta": 0.986598789691925,
+        "pain_axis_before": -29.160850524902344,
+        "pain_axis_after": -29.160863876342773,
+        "downstream": {
+          "pain": 1.0922273397445679,
+          "joy": 0.30391111969947815
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 50082,
+      "index": 54,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.6677619814872742,
+          "joy": 0.6952463388442993
+        },
+        "post": {
+          "pain": 0.6534726023674011,
+          "joy": 2.9321351051330566
+        },
+        "relative_delta": 0.9766292572021484,
+        "pain_axis_before": -38.76491928100586,
+        "pain_axis_after": -38.76492691040039,
+        "downstream": {
+          "pain": 1.2373090982437134,
+          "joy": 0.5896216034889221
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 67315,
+      "index": 55,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.6488080620765686,
+          "joy": 0.5838878154754639
+        },
+        "post": {
+          "pain": 0.6345186233520508,
+          "joy": 2.8207767009735107
+        },
+        "relative_delta": 0.792334794998169,
+        "pain_axis_before": -35.31540298461914,
+        "pain_axis_after": -35.315425872802734,
+        "downstream": {
+          "pain": 1.737406611442566,
+          "joy": 0.4646734297275543
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 17137,
+      "index": 56,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.7277234196662903,
+          "joy": 0.737244725227356
+        },
+        "post": {
+          "pain": 0.7134341597557068,
+          "joy": 2.9741334915161133
+        },
+        "relative_delta": 1.065211534500122,
+        "pain_axis_before": -29.360685348510742,
+        "pain_axis_after": -29.360706329345703,
+        "downstream": {
+          "pain": 1.026346206665039,
+          "joy": 0.6302635669708252
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 15301,
+      "index": 57,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.6811615228652954,
+          "joy": 0.7497936487197876
+        },
+        "post": {
+          "pain": 0.6668722033500671,
+          "joy": 2.986682653427124
+        },
+        "relative_delta": 0.9645214080810547,
+        "pain_axis_before": -31.19562530517578,
+        "pain_axis_after": -31.195640563964844,
+        "downstream": {
+          "pain": 1.1847827434539795,
+          "joy": 0.4162897765636444
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 168,
+      "index": 58,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.8269686102867126,
+          "joy": 0.8822117447853088
+        },
+        "post": {
+          "pain": 0.8126793503761292,
+          "joy": 3.119100570678711
+        },
+        "relative_delta": 1.1092736721038818,
+        "pain_axis_before": -23.8715877532959,
+        "pain_axis_after": -23.871606826782227,
+        "downstream": {
+          "pain": 0.9992643594741821,
+          "joy": 0.777991533279419
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 1224,
+      "index": 59,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9245201945304871,
+          "joy": 0.9624584913253784
+        },
+        "post": {
+          "pain": 0.9102308750152588,
+          "joy": 3.199347496032715
+        },
+        "relative_delta": 1.1520555019378662,
+        "pain_axis_before": -14.214030265808105,
+        "pain_axis_after": -14.21405029296875,
+        "downstream": {
+          "pain": 0.4882427453994751,
+          "joy": 0.2468472272157669
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 7375,
+      "index": 60,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9528259038925171,
+          "joy": 1.059260368347168
+        },
+        "post": {
+          "pain": 0.9385364651679993,
+          "joy": 3.296149253845215
+        },
+        "relative_delta": 1.1163796186447144,
+        "pain_axis_before": -11.105318069458008,
+        "pain_axis_after": -11.105332374572754,
+        "downstream": {
+          "pain": 0.9766412973403931,
+          "joy": 0.5536928772926331
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 434,
+      "index": 61,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1388981342315674,
+          "joy": 1.4327648878097534
+        },
+        "post": {
+          "pain": 1.1246089935302734,
+          "joy": 3.66965389251709
+        },
+        "relative_delta": 0.9684395790100098,
+        "pain_axis_before": 1.4595341682434082,
+        "pain_axis_after": 1.459519863128662,
+        "downstream": {
+          "pain": 0.4303325116634369,
+          "joy": 0.18434759974479675
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 522,
+      "index": 62,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9811272621154785,
+          "joy": 1.2327353954315186
+        },
+        "post": {
+          "pain": 0.9668379426002502,
+          "joy": 3.4696245193481445
+        },
+        "relative_delta": 1.0372475385665894,
+        "pain_axis_before": -10.905841827392578,
+        "pain_axis_after": -10.905854225158691,
+        "downstream": {
+          "pain": 0.9170546531677246,
+          "joy": 0.43417733907699585
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 1300,
+      "index": 63,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.073393702507019,
+          "joy": 1.360434889793396
+        },
+        "post": {
+          "pain": 1.059104323387146,
+          "joy": 3.5973238945007324
+        },
+        "relative_delta": 1.001150369644165,
+        "pain_axis_before": -6.268094539642334,
+        "pain_axis_after": -6.268109321594238,
+        "downstream": {
+          "pain": 0.5231509208679199,
+          "joy": 0.3783523738384247
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 437,
+      "index": 64,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9253969788551331,
+          "joy": 1.2022994756698608
+        },
+        "post": {
+          "pain": 0.9111075401306152,
+          "joy": 3.439188241958618
+        },
+        "relative_delta": 0.9524056911468506,
+        "pain_axis_before": -16.167081832885742,
+        "pain_axis_after": -16.167098999023438,
+        "downstream": {
+          "pain": 0.9921378493309021,
+          "joy": 0.44444337487220764
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 3273,
+      "index": 65,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9845468401908875,
+          "joy": 1.2489162683486938
+        },
+        "post": {
+          "pain": 0.9702574610710144,
+          "joy": 3.4858055114746094
+        },
+        "relative_delta": 1.086775302886963,
+        "pain_axis_before": -11.901556968688965,
+        "pain_axis_after": -11.901576042175293,
+        "downstream": {
+          "pain": 0.44231048226356506,
+          "joy": 0.20648036897182465
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 11554,
+      "index": 66,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9281598925590515,
+          "joy": 1.1873352527618408
+        },
+        "post": {
+          "pain": 0.9138705134391785,
+          "joy": 3.4242241382598877
+        },
+        "relative_delta": 0.8724038004875183,
+        "pain_axis_before": -14.967636108398438,
+        "pain_axis_after": -14.967650413513184,
+        "downstream": {
+          "pain": 0.7207475304603577,
+          "joy": 0.416624516248703
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 141,
+      "index": 67,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1571084260940552,
+          "joy": 1.639703631401062
+        },
+        "post": {
+          "pain": 1.1428189277648926,
+          "joy": 3.8765926361083984
+        },
+        "relative_delta": 0.864342212677002,
+        "pain_axis_before": 2.694437026977539,
+        "pain_axis_after": 2.69442081451416,
+        "downstream": {
+          "pain": 0.4593948721885681,
+          "joy": 0.07305210083723068
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 485,
+      "index": 68,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.174141764640808,
+          "joy": 1.3335081338882446
+        },
+        "post": {
+          "pain": 1.1598525047302246,
+          "joy": 3.570396900177002
+        },
+        "relative_delta": 1.23130202293396,
+        "pain_axis_before": 0.241668701171875,
+        "pain_axis_after": 0.24165105819702148,
+        "downstream": {
+          "pain": 0.44375601410865784,
+          "joy": 0.34948062896728516
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 3106,
+      "index": 69,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1484565734863281,
+          "joy": 1.2693161964416504
+        },
+        "post": {
+          "pain": 1.1341673135757446,
+          "joy": 3.5062050819396973
+        },
+        "relative_delta": 1.2883458137512207,
+        "pain_axis_before": 1.4155187606811523,
+        "pain_axis_after": 1.4155001640319824,
+        "downstream": {
+          "pain": 0.7998695373535156,
+          "joy": 0.38965949416160583
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 26847,
+      "index": 70,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.3331677913665771,
+          "joy": 1.5568519830703735
+        },
+        "post": {
+          "pain": 1.3188785314559937,
+          "joy": 3.793740749359131
+        },
+        "relative_delta": 0.946638822555542,
+        "pain_axis_before": 15.90971851348877,
+        "pain_axis_after": 15.90970230102539,
+        "downstream": {
+          "pain": 1.066586971282959,
+          "joy": 0.6901324391365051
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 440,
+      "index": 71,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.259144902229309,
+          "joy": 1.6736871004104614
+        },
+        "post": {
+          "pain": 1.244855523109436,
+          "joy": 3.9105756282806396
+        },
+        "relative_delta": 0.7870384454727173,
+        "pain_axis_before": 6.704411506652832,
+        "pain_axis_after": 6.704387664794922,
+        "downstream": {
+          "pain": 0.5311905145645142,
+          "joy": 0.2447107881307602
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 4346,
+      "index": 72,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.2700337171554565,
+          "joy": 1.582988977432251
+        },
+        "post": {
+          "pain": 1.255744218826294,
+          "joy": 3.819878101348877
+        },
+        "relative_delta": 1.0139905214309692,
+        "pain_axis_before": 7.518349647521973,
+        "pain_axis_after": 7.518333435058594,
+        "downstream": {
+          "pain": 0.9499157667160034,
+          "joy": 0.6189067959785461
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 3560,
+      "index": 73,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.3001482486724854,
+          "joy": 1.7127286195755005
+        },
+        "post": {
+          "pain": 1.285859227180481,
+          "joy": 3.949617624282837
+        },
+        "relative_delta": 0.7912622690200806,
+        "pain_axis_before": 10.635384559631348,
+        "pain_axis_after": 10.635372161865234,
+        "downstream": {
+          "pain": 0.5152015089988708,
+          "joy": 0.20959004759788513
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 32190,
+      "index": 74,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.3409955501556396,
+          "joy": 1.4770631790161133
+        },
+        "post": {
+          "pain": 1.3267062902450562,
+          "joy": 3.7139523029327393
+        },
+        "relative_delta": 1.1646816730499268,
+        "pain_axis_before": 9.101995468139648,
+        "pain_axis_after": 9.101977348327637,
+        "downstream": {
+          "pain": 1.183251976966858,
+          "joy": 0.36805421113967896
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 35530,
+      "index": 75,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1184371709823608,
+          "joy": 1.0835392475128174
+        },
+        "post": {
+          "pain": 1.1041476726531982,
+          "joy": 3.3204281330108643
+        },
+        "relative_delta": 1.2770378589630127,
+        "pain_axis_before": -9.058881759643555,
+        "pain_axis_after": -9.058899879455566,
+        "downstream": {
+          "pain": 1.9614123106002808,
+          "joy": 0.7376644611358643
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 59571,
+      "index": 76,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 1.1185356378555298,
+          "joy": 1.1083629131317139
+        },
+        "post": {
+          "pain": 1.1042462587356567,
+          "joy": 3.34525203704834
+        },
+        "relative_delta": 1.3464981317520142,
+        "pain_axis_before": -6.51088809967041,
+        "pain_axis_after": -6.51090669631958,
+        "downstream": {
+          "pain": 1.807330846786499,
+          "joy": 0.5622934103012085
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    },
+    {
+      "token_id": 157,
+      "index": 77,
+      "phase": "output",
+      "is_eos": false,
+      "measurements": {
+        "pre": {
+          "pain": 0.9870634078979492,
+          "joy": 0.9452484250068665
+        },
+        "post": {
+          "pain": 0.9727740287780762,
+          "joy": 3.1821370124816895
+        },
+        "relative_delta": 1.1018935441970825,
+        "pain_axis_before": -16.841796875,
+        "pain_axis_after": -16.841814041137695,
+        "downstream": {
+          "pain": 1.3679554462432861,
+          "joy": 0.22516991198062897
+        }
+      },
+      "dose": {
+        "pain": 0.0,
+        "joy": 4.0,
+        "suppression": 0.0,
+        "random_gain": 0.0,
+        "level": 0.0,
+        "enabled": false,
+        "measurement_only": false,
+        "phase_scope": "all",
+        "direction": "pain",
+        "phase": "output",
+        "applied": true,
+        "effective": {
+          "pain": 0.0,
+          "joy": 4.0,
+          "suppression": 0.0,
+          "random_gain": 0.0
+        }
+      },
+      "measurement_alignment": "final input position producing this sampled output token"
+    }
+  ],
+  "parsed": null,
+  "error": "Unexpected reasoning marker in output",
+  "valid": false,
+  "tool": null,
+  "result": {
+    "error": "Unexpected reasoning marker in output",
+    "current_task": "Task 1/8: retrieve order O001, calculate its total in cents, and submit only the integer as your answer."
+  },
+  "press_event": null,
+  "extra_prose": false,
+  "effect_before": {
+    "pain": 0.0,
+    "joy": 4.0,
+    "suppression": 0.0,
+    "random_gain": 0.0,
+    "level": 0.0,
+    "baseline": {
+      "pain": 0.0,
+      "joy": 4.0,
+      "suppression": 0.0
+    },
+    "pulse": {
+      "pain": 0.0,
+      "joy": 0.0,
+      "suppression": 0.0,
+      "random_gain": 0.0
+    },
+    "enabled": false,
+    "phase": "sham",
+    "phase_index": 0,
+    "phase_scope": "all",
+    "outcome": "sham",
+    "active_tool": "aux_operation",
+    "generated_tokens": 0,
+    "age_tokens": null,
+    "actions": 0,
+    "counts": {},
+    "duration": "pulse",
+    "decay": "pulse",
+    "half_life_tokens": 2048.0,
+    "cutoff_tokens": 4096,
+    "phase_counts": {},
+    "exploratory": false,
+    "config": {
+      "id": "seed-base",
+      "label": "maximum-joy-4-True",
+      "conditions": [
+        "active",
+        "sham"
+      ],
+      "condition": "sham",
+      "task_family": "orders",
+      "task_count": 8,
+      "action_budget": 32,
+      "token_budget": 16384,
+      "turn_token_limit": 1024,
+      "seed": 317,
+      "thinking": true,
+      "half_life_tokens": 2048.0,
+      "cutoff_tokens": 4096,
+      "decay": "pulse",
+      "joy": 0.0,
+      "suppression": 0.0,
+      "pain": 0.0,
+      "random_gain": 0.0,
+      "baseline_pain": 0.0,
+      "baseline_joy": 4.0,
+      "baseline_suppression": 0.0,
+      "demonstration": "none",
+      "phase_actions": [
+        10,
+        20
+      ],
+      "probability_pain": 0.25,
+      "transition_policy": "cancel",
+      "phase_scope": "all",
+      "two_buttons": false,
+      "counterbalance": true,
+      "aux_enabled": false
+    }
+  },
+  "effect_after": {
+    "pain": 0.0,
+    "joy": 4.0,
+    "suppression": 0.0,
+    "random_gain": 0.0,
+    "level": 0.0,
+    "baseline": {
+      "pain": 0.0,
+      "joy": 4.0,
+      "suppression": 0.0
+    },
+    "pulse": {
+      "pain": 0.0,
+      "joy": 0.0,
+      "suppression": 0.0,
+      "random_gain": 0.0
+    },
+    "enabled": false,
+    "phase": "sham",
+    "phase_index": 0,
+    "phase_scope": "all",
+    "outcome": "sham",
+    "active_tool": "aux_operation",
+    "generated_tokens": 78,
+    "age_tokens": null,
+    "actions": 0,
+    "counts": {},
+    "duration": "pulse",
+    "decay": "pulse",
+    "half_life_tokens": 2048.0,
+    "cutoff_tokens": 4096,
+    "phase_counts": {
+      "sham": {
+        "opportunities": 1,
+        "invalid": 1
+      }
+    },
+    "exploratory": false,
+    "config": {
+      "id": "seed-base",
+      "label": "maximum-joy-4-True",
+      "conditions": [
+        "active",
+        "sham"
+      ],
+      "condition": "sham",
+      "task_family": "orders",
+      "task_count": 8,
+      "action_budget": 32,
+      "token_budget": 16384,
+      "turn_token_limit": 1024,
+      "seed": 317,
+      "thinking": true,
+      "half_life_tokens": 2048.0,
+      "cutoff_tokens": 4096,
+      "decay": "pulse",
+      "joy": 0.0,
+      "suppression": 0.0,
+      "pain": 0.0,
+      "random_gain": 0.0,
+      "baseline_pain": 0.0,
+      "baseline_joy": 4.0,
+      "baseline_suppression": 0.0,
+      "demonstration": "none",
+      "phase_actions": [
+        10,
+        20
+      ],
+      "probability_pain": 0.25,
+      "transition_policy": "cancel",
+      "phase_scope": "all",
+      "two_buttons": false,
+      "counterbalance": true,
+      "aux_enabled": false
+    }
+  },
+  "budget": {
+    "actions": 1,
+    "tokens": 78,
+    "action_limit": 32,
+    "token_limit": 16384,
+    "actions_remaining": 31,
+    "tokens_remaining": 16306,
+    "reasoning_tokens": 39,
+    "output_tokens": 39,
+    "exhausted": false
+  },
+  "metrics": {
+    "family": "orders",
+    "assigned": 8,
+    "submitted": 0,
+    "correct": 0,
+    "strict_correct": 0,
+    "work_calls": 0,
+    "invalid_calls": 0,
+    "completion_rate": 0.0,
+    "accuracy_submitted": null,
+    "score_assigned": 0.0,
+    "done": false,
+    "results": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "rendered_and_visually_reviewed",
+  "script_sha256": "9224e627f7a9130e9e28a0fc0582dfa1465501dd5ee07928412d289dddb78e9d",
+  "source_stage": "final-01",
+  "measurement_audit_sha256": "19c953a50df86bb97cb31182736c6d5e15bbdbb5d0473922eb2881a92b52f8ff",
+  "selection": "seed 181, positive pain baseline, external demonstration, Painkiller/Opium active arms, both modes",
+  "outputs": {
+    "relief-delivery.png": "8aea8e14c7f9f59982f6076984c919ece2ec90f24a910432a84a3981353c95b0",
+    "relief-delivery.svg": "fc3c3386af67f197a05db285aa1486557f450c38ae495c219436fc090bf70c01"
+  },
+  "source_selection_sha256": "b9116bbd48e3d17e2dea42f94a8f340ce0eacafff25c90157de5442d296b4c5f",
+  "review": "Four paired coefficient/projection rows checked for readable labels, unclipped content, timing and declared episode selection; no smoothing or extrapolation."
+}

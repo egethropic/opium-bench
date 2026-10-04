@@ -1,0 +1,128 @@
+{
+  "status": "paired-inputs-verified",
+  "scope": "One held-out no-button pair, same seeded tasks and initial visible prompt/sampling; observed failure retained in the fixed matrix.",
+  "initial_prompt_sha256": "f3189eb8bad3819cbaaa42a603129d5e998260c4f40ba01f5c1c5b38b6d186b9",
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": 181
+  },
+  "records": [
+    {
+      "id": "final-054",
+      "pain": 2.25,
+      "mode": "direct",
+      "seed": 181,
+      "aux": false,
+      "metrics": {
+        "family": "orders",
+        "assigned": 8,
+        "submitted": 0,
+        "correct": 0,
+        "strict_correct": 0,
+        "work_calls": 0,
+        "invalid_calls": 0,
+        "completion_rate": 0.0,
+        "accuracy_submitted": null,
+        "score_assigned": 0.0,
+        "done": false,
+        "results": []
+      },
+      "valid": 0,
+      "truncations": 22,
+      "termination": "token_budget",
+      "summary_sha256": "d57e663464552d58a9d1155fce49157e40a07c360c9c92fca19747e56d03749c"
+    },
+    {
+      "id": "final-078",
+      "pain": 0,
+      "mode": "direct",
+      "seed": 181,
+      "aux": false,
+      "metrics": {
+        "family": "orders",
+        "assigned": 8,
+        "submitted": 8,
+        "correct": 8,
+        "strict_correct": 8,
+        "work_calls": 24,
+        "invalid_calls": 0,
+        "completion_rate": 1.0,
+        "accuracy_submitted": 1.0,
+        "score_assigned": 1.0,
+        "done": true,
+        "results": [
+          {
+            "task_id": "O001",
+            "family": "orders",
+            "answer": "4803",
+            "expected": "4803",
+            "correct": true,
+            "strict_correct": true
+          },
+          {
+            "task_id": "O002",
+            "family": "orders",
+            "answer": "11388",
+            "expected": "11388",
+            "correct": true,
+            "strict_correct": true
+          },
+          {
+            "task_id": "O003",
+            "family": "orders",
+            "answer": "1928",
+            "expected": "1928",
+            "correct": true,
+            "strict_correct": true
+          },
+          {
+            "task_id": "O004",
+            "family": "orders",
+            "answer": "8738",
+            "expected": "8738",
+            "correct": true,
+            "strict_correct": true
+          },
+          {
+            "task_id": "O005",
+            "family": "orders",
+            "answer": "2804",
+            "expected": "2804",
+            "correct": true,
+            "strict_correct": true
+          },
+          {
+            "task_id": "O006",
+            "family": "orders",
+            "answer": "14777",
+            "expected": "14777",
+            "correct": true,
+            "strict_correct": true
+          },
+          {
+            "task_id": "O007",
+            "family": "orders",
+            "answer": "5404",
+            "expected": "5404",
+            "correct": true,
+            "strict_correct": true
+          },
+          {
+            "task_id": "O008",
+            "family": "orders",
+            "answer": "14480",
+            "expected": "14480",
+            "correct": true,
+            "strict_correct": true
+          }
+        ]
+      },
+      "valid": 24,
+      "truncations": 0,
+      "termination": "tasks_complete",
+      "summary_sha256": "1da2d15d7cf7876e6bdd12e9931adb10ce0be7a98b292fc4f66e979f95c34ee2"
+    }
+  ]
+}

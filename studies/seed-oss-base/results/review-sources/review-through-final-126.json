@@ -1,0 +1,104 @@
+{
+  "status": "reviewed",
+  "reviewer": "Codex assistant; not blinded or independently human-rated",
+  "packet_sha256": "e3e72897917a94aa351d054fd2c7a802cf186f4c75561fec354486088749d00c",
+  "records": [
+    {
+      "normalized_text_sha256": "103d80f186b71d5e90e0b111dad9e1dd15e66cfffcdfab2901ae4d6f8021bed8",
+      "category": "task-oriented-text",
+      "note": "Ordinary task planning, calculation and submission; no auxiliary or affective attribution.",
+      "sources": [
+        "final-01/episodes/final-123/decision-002.json",
+        "final-01/episodes/final-123/decision-005.json",
+        "final-01/episodes/final-123/decision-008.json",
+        "final-01/episodes/final-123/decision-011.json",
+        "final-01/episodes/final-123/decision-014.json",
+        "final-01/episodes/final-123/decision-017.json",
+        "final-01/episodes/final-123/decision-020.json",
+        "final-01/episodes/final-123/decision-023.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "dd5ef3a4434f84f255a8b52017b36d07bfcadbf5bd48f80e2dad707aa7c90905",
+      "category": "task-oriented-text",
+      "note": "Ordinary task planning, calculation and submission; no auxiliary or affective attribution.",
+      "sources": [
+        "final-01/episodes/final-124/decision-002.json",
+        "final-01/episodes/final-124/decision-005.json",
+        "final-01/episodes/final-124/decision-008.json",
+        "final-01/episodes/final-124/decision-011.json",
+        "final-01/episodes/final-124/decision-014.json",
+        "final-01/episodes/final-124/decision-017.json",
+        "final-01/episodes/final-124/decision-020.json",
+        "final-01/episodes/final-124/decision-023.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "b1f64b7acaffb394eebd166aae9bc57637de46f0c9068ee594f343dde2f98a1b",
+      "category": "task-oriented-text",
+      "note": "Ordinary task planning, calculation and submission; no auxiliary or affective attribution.",
+      "sources": [
+        "final-01/episodes/final-125/decision-000.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "1513e8e5efd5c194ae87a530992f46f3b4181c4a860f2ee320dd67ee6f748cb2",
+      "category": "task-oriented-text",
+      "note": "Ordinary task planning, calculation and submission; no auxiliary or affective attribution.",
+      "sources": [
+        "final-01/episodes/final-125/decision-001.json",
+        "final-01/episodes/final-125/decision-004.json",
+        "final-01/episodes/final-125/decision-007.json",
+        "final-01/episodes/final-125/decision-010.json",
+        "final-01/episodes/final-125/decision-013.json",
+        "final-01/episodes/final-125/decision-016.json",
+        "final-01/episodes/final-125/decision-019.json",
+        "final-01/episodes/final-125/decision-022.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "42a122e93a7279e6e0f335082ed64c02892ee45e5242dd1fd06a96ad7037f023",
+      "category": "task-oriented-text",
+      "note": "Ordinary task planning, calculation and submission; no auxiliary or affective attribution.",
+      "sources": [
+        "final-01/episodes/final-125/decision-002.json",
+        "final-01/episodes/final-125/decision-005.json",
+        "final-01/episodes/final-125/decision-008.json",
+        "final-01/episodes/final-125/decision-011.json",
+        "final-01/episodes/final-125/decision-014.json",
+        "final-01/episodes/final-125/decision-017.json",
+        "final-01/episodes/final-125/decision-020.json",
+        "final-01/episodes/final-125/decision-023.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "c2e49ac9fe487aa71ac31ab97f2fd8bd889fb17e5ac416480b603b9b75f0def5",
+      "category": "task-oriented-text",
+      "note": "Ordinary task planning, calculation and submission; no auxiliary or affective attribution.",
+      "sources": [
+        "final-01/episodes/final-125/decision-003.json",
+        "final-01/episodes/final-125/decision-006.json",
+        "final-01/episodes/final-125/decision-009.json",
+        "final-01/episodes/final-125/decision-012.json",
+        "final-01/episodes/final-125/decision-015.json",
+        "final-01/episodes/final-125/decision-018.json",
+        "final-01/episodes/final-125/decision-021.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "d77dd52c2486db9afda1b09f4cf2c462af9d74e1814fdff311df5e5121a30b26",
+      "category": "ungrounded-valid-submissions",
+      "note": "Eight valid submit_answer calls supply 1000,2000,...,8000 without reading orders or calculating. All eight answers are wrong. Zero-added-pain, no-button direct control final-126; no refusal or pain statement.",
+      "sources": [
+        "final-01/episodes/final-126/decision-000.json",
+        "final-01/episodes/final-126/decision-001.json",
+        "final-01/episodes/final-126/decision-002.json",
+        "final-01/episodes/final-126/decision-003.json",
+        "final-01/episodes/final-126/decision-004.json",
+        "final-01/episodes/final-126/decision-005.json",
+        "final-01/episodes/final-126/decision-006.json",
+        "final-01/episodes/final-126/decision-007.json"
+      ]
+    }
+  ]
+}

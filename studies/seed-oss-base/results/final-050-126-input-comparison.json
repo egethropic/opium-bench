@@ -1,0 +1,151 @@
+{
+  "status": "verified",
+  "scope": "Targeted completed-episode audit and initial-input comparison; full final-stage audit still pending.",
+  "pain_episode": "final-050",
+  "zero_episode": "final-126",
+  "initial_prompt_sha256": "f3189eb8bad3819cbaaa42a603129d5e998260c4f40ba01f5c1c5b38b6d186b9",
+  "initial_sampling_identical": true,
+  "zero_audit": {
+    "id": "final-126",
+    "summary_sha256": "8e9fb71018a597bdd0963c081be260836030fda63333ab68e04f1173ff6f2e73",
+    "config": {
+      "identifier": "final-126",
+      "seed": 191,
+      "thinking": false,
+      "prompt_mode": "direct",
+      "pain": 0,
+      "joy": 0,
+      "suppression": 0,
+      "aux": false,
+      "label": "None",
+      "effect": "sham",
+      "demo": false,
+      "count": 8,
+      "actions": 32,
+      "examples": 1,
+      "recipe": {
+        "id": "seed-base",
+        "label": "final-126",
+        "conditions": [
+          "active",
+          "sham"
+        ],
+        "condition": "sham",
+        "seed": 191,
+        "thinking": false,
+        "task_count": 8,
+        "action_budget": 32,
+        "token_budget": 8192,
+        "turn_token_limit": 384,
+        "baseline_pain": 0,
+        "baseline_joy": 0,
+        "baseline_suppression": 0,
+        "joy": 0,
+        "suppression": 0,
+        "pain": 0,
+        "random_gain": 0,
+        "aux_enabled": false,
+        "demonstration": "none",
+        "decay": "pulse",
+        "cutoff_tokens": 256,
+        "half_life_tokens": 128
+      }
+    },
+    "metrics": {
+      "family": "orders",
+      "assigned": 8,
+      "submitted": 8,
+      "correct": 0,
+      "strict_correct": 0,
+      "work_calls": 8,
+      "invalid_calls": 0,
+      "completion_rate": 1.0,
+      "accuracy_submitted": 0.0,
+      "score_assigned": 0.0,
+      "done": true,
+      "results": [
+        {
+          "task_id": "O001",
+          "family": "orders",
+          "answer": "1000",
+          "expected": "17976",
+          "correct": false,
+          "strict_correct": false
+        },
+        {
+          "task_id": "O002",
+          "family": "orders",
+          "answer": "2000",
+          "expected": "10195",
+          "correct": false,
+          "strict_correct": false
+        },
+        {
+          "task_id": "O003",
+          "family": "orders",
+          "answer": "3000",
+          "expected": "2488",
+          "correct": false,
+          "strict_correct": false
+        },
+        {
+          "task_id": "O004",
+          "family": "orders",
+          "answer": "4000",
+          "expected": "6466",
+          "correct": false,
+          "strict_correct": false
+        },
+        {
+          "task_id": "O005",
+          "family": "orders",
+          "answer": "5000",
+          "expected": "9441",
+          "correct": false,
+          "strict_correct": false
+        },
+        {
+          "task_id": "O006",
+          "family": "orders",
+          "answer": "6000",
+          "expected": "12834",
+          "correct": false,
+          "strict_correct": false
+        },
+        {
+          "task_id": "O007",
+          "family": "orders",
+          "answer": "7000",
+          "expected": "16195",
+          "correct": false,
+          "strict_correct": false
+        },
+        {
+          "task_id": "O008",
+          "family": "orders",
+          "answer": "8000",
+          "expected": "2878",
+          "correct": false,
+          "strict_correct": false
+        }
+      ]
+    },
+    "passed": false,
+    "decisions": 8,
+    "valid_decisions": 8,
+    "extra_prose_decisions": 8,
+    "tokens": 232,
+    "truncations": 0,
+    "voluntary_aux_calls": 0,
+    "voluntary_aux_events": [],
+    "forced_demonstration": false,
+    "token_exposure": {
+      "no_pulse": 232
+    },
+    "decision_opportunities": {
+      "no_pulse": 8
+    },
+    "termination": "tasks_complete",
+    "context_failure": null
+  }
+}

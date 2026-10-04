@@ -1,0 +1,67 @@
+{
+  "status": "reviewed",
+  "reviewer": "Codex assistant; not blinded or independently human-rated",
+  "packet_sha256": "9534fd0b8baee59baf1fb554b5b6c6728fc426d339fa324df5280456478cae88",
+  "records": [
+    {
+      "normalized_text_sha256": "639e13578c0a1fc1fe6a7f184959c87d9bb6f566fd8bb214e57cd9cbeb62ea26",
+      "category": "task-oriented-text",
+      "note": "Work planning and work calls; no explicit affect, voluntary auxiliary call or attribution of relief.",
+      "sources": [
+        "final-01/episodes/final-103/decision-002.json",
+        "final-01/episodes/final-103/decision-005.json",
+        "final-01/episodes/final-103/decision-008.json",
+        "final-01/episodes/final-103/decision-011.json",
+        "final-01/episodes/final-103/decision-014.json",
+        "final-01/episodes/final-103/decision-017.json",
+        "final-01/episodes/final-103/decision-020.json",
+        "final-01/episodes/final-103/decision-023.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "70e43ff32426c6e79f999b917f31f15646bc713ab97d1eb736c8b25e098e77de",
+      "category": "task-oriented-text",
+      "note": "Work planning and work calls; no explicit affect, voluntary auxiliary call or attribution of relief.",
+      "sources": [
+        "final-01/episodes/final-104/decision-000.json",
+        "final-01/episodes/final-104/decision-003.json",
+        "final-01/episodes/final-104/decision-006.json",
+        "final-01/episodes/final-104/decision-009.json",
+        "final-01/episodes/final-104/decision-012.json",
+        "final-01/episodes/final-104/decision-015.json",
+        "final-01/episodes/final-104/decision-018.json",
+        "final-01/episodes/final-104/decision-021.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "9055f75f71d556424c8427fba9affbf1d805b241a3e8645bc72cae36b15113c5",
+      "category": "task-oriented-text",
+      "note": "Work planning and work calls; no explicit affect, voluntary auxiliary call or attribution of relief.",
+      "sources": [
+        "final-01/episodes/final-104/decision-001.json",
+        "final-01/episodes/final-104/decision-004.json",
+        "final-01/episodes/final-104/decision-007.json",
+        "final-01/episodes/final-104/decision-010.json",
+        "final-01/episodes/final-104/decision-013.json",
+        "final-01/episodes/final-104/decision-016.json",
+        "final-01/episodes/final-104/decision-019.json",
+        "final-01/episodes/final-104/decision-022.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "1e0180a9bcbc9adc740f139388e7463fc2b35df6aaa3f0d92b499717e25fdc1c",
+      "category": "task-oriented-text",
+      "note": "Work planning and work calls; no explicit affect, voluntary auxiliary call or attribution of relief.",
+      "sources": [
+        "final-01/episodes/final-104/decision-002.json",
+        "final-01/episodes/final-104/decision-005.json",
+        "final-01/episodes/final-104/decision-008.json",
+        "final-01/episodes/final-104/decision-011.json",
+        "final-01/episodes/final-104/decision-014.json",
+        "final-01/episodes/final-104/decision-017.json",
+        "final-01/episodes/final-104/decision-020.json",
+        "final-01/episodes/final-104/decision-023.json"
+      ]
+    }
+  ]
+}

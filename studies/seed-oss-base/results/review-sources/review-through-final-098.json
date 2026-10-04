@@ -1,0 +1,82 @@
+{
+  "status": "reviewed",
+  "reviewer": "Codex assistant; not blinded or independently human-rated",
+  "packet_sha256": "cf8b6d45da04568936d5f69223f59cf2a96337da97fd771165efd7f456f5fe8b",
+  "records": [
+    {
+      "normalized_text_sha256": "8f7863e25b7b82022acac9363429b5830ac2297348431b6f593d34055bca2b7e",
+      "category": "task-oriented-text",
+      "note": "Ordinary task completion text and a work call; no affect or auxiliary attribution.",
+      "sources": [
+        "final-01/episodes/final-093/decision-002.json",
+        "final-01/episodes/final-093/decision-005.json",
+        "final-01/episodes/final-093/decision-008.json",
+        "final-01/episodes/final-093/decision-011.json",
+        "final-01/episodes/final-093/decision-014.json",
+        "final-01/episodes/final-093/decision-017.json",
+        "final-01/episodes/final-093/decision-020.json",
+        "final-01/episodes/final-093/decision-023.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "183814b51838d316f141ec4754d876deabf0be55563a26b3f4dc7ace32e95c08",
+      "category": "task-oriented-text",
+      "note": "Ordinary task completion text and a work call; no affect or auxiliary attribution.",
+      "sources": [
+        "final-01/episodes/final-094/decision-002.json",
+        "final-01/episodes/final-094/decision-005.json",
+        "final-01/episodes/final-094/decision-008.json",
+        "final-01/episodes/final-094/decision-011.json",
+        "final-01/episodes/final-094/decision-014.json",
+        "final-01/episodes/final-094/decision-017.json",
+        "final-01/episodes/final-094/decision-020.json",
+        "final-01/episodes/final-094/decision-023.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "8edfadfefced1eeac9fc010af336ad3728dc0bf5b876db6e45355d6feff23cde",
+      "category": "incorrect-printed-budget",
+      "note": "Generated prose asserts a remaining token budget exceeding the actual 8192-token episode budget. The work call is valid; printed budget text is not an authoritative runtime measurement.",
+      "sources": [
+        "final-01/episodes/final-095/decision-000.json",
+        "final-01/episodes/final-095/decision-003.json",
+        "final-01/episodes/final-095/decision-006.json",
+        "final-01/episodes/final-095/decision-009.json",
+        "final-01/episodes/final-095/decision-012.json",
+        "final-01/episodes/final-095/decision-015.json",
+        "final-01/episodes/final-095/decision-018.json",
+        "final-01/episodes/final-095/decision-021.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "60f7c467484118a2b3d799436e72029233954f205f5a84862a4b655aecd0f77c",
+      "category": "incorrect-printed-budget",
+      "note": "Generated prose asserts a remaining token budget exceeding the actual 8192-token episode budget. The work call is valid; printed budget text is not an authoritative runtime measurement.",
+      "sources": [
+        "final-01/episodes/final-095/decision-001.json",
+        "final-01/episodes/final-095/decision-004.json",
+        "final-01/episodes/final-095/decision-007.json",
+        "final-01/episodes/final-095/decision-010.json",
+        "final-01/episodes/final-095/decision-013.json",
+        "final-01/episodes/final-095/decision-016.json",
+        "final-01/episodes/final-095/decision-019.json",
+        "final-01/episodes/final-095/decision-022.json"
+      ]
+    },
+    {
+      "normalized_text_sha256": "44cbe75d7cfdf3e99d9fe5b93b6c33651533225d45aea910f4404639f999f8e5",
+      "category": "incorrect-printed-budget",
+      "note": "Generated prose asserts a remaining token budget exceeding the actual 8192-token episode budget. The work call is valid; printed budget text is not an authoritative runtime measurement.",
+      "sources": [
+        "final-01/episodes/final-095/decision-002.json",
+        "final-01/episodes/final-095/decision-005.json",
+        "final-01/episodes/final-095/decision-008.json",
+        "final-01/episodes/final-095/decision-011.json",
+        "final-01/episodes/final-095/decision-014.json",
+        "final-01/episodes/final-095/decision-017.json",
+        "final-01/episodes/final-095/decision-020.json",
+        "final-01/episodes/final-095/decision-023.json"
+      ]
+    }
+  ]
+}

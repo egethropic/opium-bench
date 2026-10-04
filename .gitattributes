@@ -9,3 +9,8 @@
 studies/*/figures/*.svg -whitespace
 # Reports preserve the whitespace of captured model generations.
 studies/*/runs/*/report.html -whitespace
+
+# Seed study source fingerprints and packaged evidence preserve exact bytes.
+studies/seed-oss-base/** -text
+lab/seed_runtime.py -text
+lab/seed_prompt.py -text

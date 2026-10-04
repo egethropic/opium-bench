@@ -1,0 +1,36 @@
+{
+  "archives": [
+    {
+      "file": "seed-preflight-01.zip",
+      "bytes": 980806,
+      "sha256": "6e724d48936d13fba911ef5fb4050a362e38b64ba24201d5a64e390544d41a77",
+      "files": 274,
+      "uncompressed_bytes": 11902065,
+      "audit_sha256": "c6366d793978aac7ebd0a3605b72974bafb5af997f385a6edbed8c72b9785665"
+    },
+    {
+      "file": "seed-preflight-02.zip",
+      "bytes": 1139828,
+      "sha256": "d1f053f337c954eb2990961aa68992f4f53f4a50f428706d205be3326b5bb301",
+      "files": 301,
+      "uncompressed_bytes": 13123479,
+      "audit_sha256": "9f0af9fe393c3989745138354dbe7c12f7f9a868293191c46a64194da2be0ae6"
+    },
+    {
+      "file": "seed-capability-01.zip",
+      "bytes": 39387532,
+      "sha256": "0622b7fcb13725aee460ad5832728ed989ae6827d6ffb66aafbbc9ba359818c7",
+      "files": 3280,
+      "uncompressed_bytes": 283145085,
+      "audit_sha256": "e539fa0c39e7a1396afa4fd35e17fc3e59cc89fa1cc26d99035d376955532bda"
+    },
+    {
+      "file": "seed-final-01.zip",
+      "bytes": 42456640,
+      "sha256": "e1002f2b74e3031ad689cc5bce147037144008f82950893fb486002410cbbb6b",
+      "files": 4972,
+      "uncompressed_bytes": 340348521,
+      "audit_sha256": "d5ff86a5fa12fdb3bab77992e28c6c8ef16d4360865eb0a43d10b5e83e3759ff"
+    }
+  ]
+}

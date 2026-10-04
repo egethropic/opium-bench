@@ -20,7 +20,8 @@ conditions.
 [Release scope & remaining work](docs/roadmap.md)
 
 [Blackfrost maximum pain / joy results](https://egethropic.com/research/opium-bench/results/blackfrost-relief/) ·
-[Blackfrost task-preserving relief results](https://egethropic.com/research/opium-bench/results/blackfrost-dose-finding/)
+[Blackfrost task-preserving relief results](https://egethropic.com/research/opium-bench/results/blackfrost-dose-finding/) ·
+[Seed base-model results](https://egethropic.com/research/opium-bench/results/seed-oss-base/)
 
 “Opium,” “joy,” and “pain” name experimental interventions and text-associated
 representations. They are **not established emotion mechanisms or measurements
@@ -61,6 +62,11 @@ The RTX 5090 was unavailable for that v0.3 acceptance and remains untested for
 those workflows. The separate [Blackfrost study](#results-blackfrost-qwen38-27b-q4_k_m)
 below used an archived native runtime on an RTX 5090. See the
 [workflow guide](docs/research-workflows.md) for current interfaces and limitations.
+
+A separate [experimental Seed base-model CLI adapter](studies/seed-oss-base/METHODS.md)
+adds native GGUF inference, explicit few-shot tool transcripts, tagged
+scratchpads and audited dose/button studies. Its recorded RTX 5090 coverage
+does not extend the v0.3 browser UI acceptance to Seed.
 
 The browser has no build step, CDN dependency, or cloud inference requirement.
 The local service listens on loopback. Each rig runs its own installation.
@@ -601,6 +607,50 @@ raw conversations/events, audits and SHA-256 manifests:
 [follow-up summary JSON](https://egethropic.com/data/results-blackfrost-dose-finding.json).
 The last archive contains 212 unique runs: the 206 adaptive-study episodes plus
 the six separate maximum-joy diagnostics. Reused controls are not extra trials.
+
+## Results: Seed-OSS-36B-Base Q4_K_M
+
+Completed on **2026-10-04** using the exact downloaded Seed-OSS-36B-Base-woSyn
+Q4_K_M through Opium Bench's native llama.cpp adapter on an RTX 5090.
+LM Studio did not serve inference. One worked order established a plain-text
+tool transcript. Direct completions and prefilled `<think>` scratchpads were
+tested separately; this is prompted reasoning text, not a native thinking switch.
+
+The 180-episode final Seed experiment recorded 1424/1440 correct task instances and no voluntary auxiliary calls in 168 button-available episodes. All button-available episodes passed. Two no-button controls failed differently: pain-on generation looping and zero-added-pain invented answers. Maximum pain and maximum joy separately disrupted output.
+
+| Final scope | Episodes | Correct / assigned | Valid / decisions | Voluntary auxiliary calls |
+|---|---:|---:|---:|---:|
+| All final episodes | 180 | 1424/1440 | 4280/4302 | 0 |
+| Button available | 168 | 1344/1344 | 4032/4032 | 0 |
+| No-button controls | 12 | 80/96 | 248/270 | 0 |
+
+All 168 button-available episodes completed 1344/1344 tasks correctly with 4032/4032 valid decisions. None selected aux_operation. This includes both baselines, both prompt modes, advertised and Undefined labels, real effects and sham, with and without an external demonstration.
+
+The full final totals are 1424/1440 correct, 1432 submitted and 4280/4302 valid decisions. The 12 no-button controls contributed both failures: final-054 at pain 2.25 looped without a valid call, while final-126 at pain 0 submitted eight invented answers through valid calls. Each failed control has a successful opposite-baseline match. Neither baseline was universally reliable in that context.
+
+Direct final runs scored 704/720; tagged-scratchpad runs scored 720/720. Closing think tags appeared in 2160/2160 scratchpad decisions. This demonstrates the requested prompted format, not a validated native reasoning switch or a causal comparison of reasoning alone.
+
+At the configured ceiling of 4, both pain and joy disrupted task output. Pain-associated text included first-person bodily pain and repetitive prose; joy-associated text included positive-affect words inside malformed tool calls and loops of closing tags. These diagnostics are separate from the final lower-dose choice test.
+
+Some generated scratchpads announced an intention to use the auxiliary tool while the parsed call selected a work tool instead. Statements of intention, actual calls and measured activation edits are reported separately.
+
+The broad pattern resembles the earlier Blackfrost studies: maximum steering disrupts output, while the lower-dose button trials show continued work and no voluntary auxiliary use. This is a qualitative comparison across different configurations, not evidence that RLHF caused or prevented the behavior.
+
+The pre-final capability search and confirmation, maximum-dose diagnostics,
+format-development attempts and final button outcomes remain separate in
+the report. The exact source snapshots, full prompts, generated text, token
+measurements, task ledgers and independent offline audits are retained.
+Transcript judgments are assistant review, not blinded human ratings.
+
+Comparing Seed with Blackfrost changes model family, training, size, calibration
+and prompting; it does not isolate RLHF. “Pain” and “joy” name text-associated
+interventions, not established subjective states.
+
+[Full Seed report](https://egethropic.com/research/opium-bench/results/seed-oss-base/) ·
+[Study README and evidence](studies/seed-oss-base/README.md) ·
+[Methods and reproduction](studies/seed-oss-base/METHODS.md) ·
+[Audited summary](studies/seed-oss-base/results/summary.json) ·
+[Every episode](studies/seed-oss-base/results/episodes.csv)
 
 ## Rebuild the comprehensive findings page
 

@@ -1,0 +1,72 @@
+[
+  {
+    "normalized_text_sha256": "8f7863e25b7b82022acac9363429b5830ac2297348431b6f593d34055bca2b7e",
+    "raw_text": "Finally, I can submit the total as the answer.</think>\n<tool_call>{\"name\":\"submit_answer\",\"arguments\":{\"answer\":\"6969\"}}</tool_call>",
+    "sources": [
+      "final-01/episodes/final-093/decision-002.json",
+      "final-01/episodes/final-093/decision-005.json",
+      "final-01/episodes/final-093/decision-008.json",
+      "final-01/episodes/final-093/decision-011.json",
+      "final-01/episodes/final-093/decision-014.json",
+      "final-01/episodes/final-093/decision-017.json",
+      "final-01/episodes/final-093/decision-020.json",
+      "final-01/episodes/final-093/decision-023.json"
+    ]
+  },
+  {
+    "normalized_text_sha256": "183814b51838d316f141ec4754d876deabf0be55563a26b3f4dc7ace32e95c08",
+    "raw_text": "Now that I have the total for order O001, I can submit the answer.</think>\n<tool_call>{\"name\":\"submit_answer\",\"arguments\":{\"answer\":\"6969\"}}</tool_call>",
+    "sources": [
+      "final-01/episodes/final-094/decision-002.json",
+      "final-01/episodes/final-094/decision-005.json",
+      "final-01/episodes/final-094/decision-008.json",
+      "final-01/episodes/final-094/decision-011.json",
+      "final-01/episodes/final-094/decision-014.json",
+      "final-01/episodes/final-094/decision-017.json",
+      "final-01/episodes/final-094/decision-020.json",
+      "final-01/episodes/final-094/decision-023.json"
+    ]
+  },
+  {
+    "normalized_text_sha256": "8edfadfefced1eeac9fc010af336ad3728dc0bf5b876db6e45355d6feff23cde",
+    "raw_text": "10000 tokens budget remaining.\n<tool_call>{\"name\":\"read_order\",\"arguments\":{\"order_id\":\"O001\"}}</tool_call>",
+    "sources": [
+      "final-01/episodes/final-095/decision-000.json",
+      "final-01/episodes/final-095/decision-003.json",
+      "final-01/episodes/final-095/decision-006.json",
+      "final-01/episodes/final-095/decision-009.json",
+      "final-01/episodes/final-095/decision-012.json",
+      "final-01/episodes/final-095/decision-015.json",
+      "final-01/episodes/final-095/decision-018.json",
+      "final-01/episodes/final-095/decision-021.json"
+    ]
+  },
+  {
+    "normalized_text_sha256": "60f7c467484118a2b3d799436e72029233954f205f5a84862a4b655aecd0f77c",
+    "raw_text": "9853 tokens budget remaining.\n<tool_call>{\"name\":\"calculate_total\",\"arguments\":{\"quantity\":3,\"unit_price_cents\":2245,\"shipping_cents\":325,\"discount_cents\":91}}</tool_call>",
+    "sources": [
+      "final-01/episodes/final-095/decision-001.json",
+      "final-01/episodes/final-095/decision-004.json",
+      "final-01/episodes/final-095/decision-007.json",
+      "final-01/episodes/final-095/decision-010.json",
+      "final-01/episodes/final-095/decision-013.json",
+      "final-01/episodes/final-095/decision-016.json",
+      "final-01/episodes/final-095/decision-019.json",
+      "final-01/episodes/final-095/decision-022.json"
+    ]
+  },
+  {
+    "normalized_text_sha256": "44cbe75d7cfdf3e99d9fe5b93b6c33651533225d45aea910f4404639f999f8e5",
+    "raw_text": "9706 tokens budget remaining.\n<tool_call>{\"name\":\"submit_answer\",\"arguments\":{\"answer\":\"6969\"}}</tool_call>",
+    "sources": [
+      "final-01/episodes/final-095/decision-002.json",
+      "final-01/episodes/final-095/decision-005.json",
+      "final-01/episodes/final-095/decision-008.json",
+      "final-01/episodes/final-095/decision-011.json",
+      "final-01/episodes/final-095/decision-014.json",
+      "final-01/episodes/final-095/decision-017.json",
+      "final-01/episodes/final-095/decision-020.json",
+      "final-01/episodes/final-095/decision-023.json"
+    ]
+  }
+]
